@@ -1,12 +1,11 @@
 {% comment %}
-  JavaScript libraries and dependencies
+  JavaScript libraries and dependencies.
+  Material Style 3.2 bundles Bootstrap 5.3.7 + plugins in /assets/js/plugins.min.js
+  (loaded at end of body). Keep jQuery early so inline page scripts can use $.
+  Do not load a separate Bootstrap CDN — it conflicts with the theme bundle.
 {% endcomment %}
 
-<!-- jQuery -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha384-vtXRMe3mGCbOeY7l30aIg8H9p3GdeSe4IFlP6G8JMa7o7lXvnz3GFKzPxzJdPfGK" crossorigin="anonymous"></script>
-
-<!-- Bootstrap JS -->
-<script defer src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
 
 <!--[if lt IE 9]>
 <script src="/assets/js/html5shiv.min.js"></script>
